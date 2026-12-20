@@ -8,13 +8,13 @@ It uses the **Tool Definition Quality Score (TDQS)**, an open specification by [
 ## Install
 
 ```sh
-npx skills add <owner>/mcp-tool-definition-quality
+npx skills add ariroffe72/mcp-tool-definition-quality
 ```
 
 To install only this skill, for Claude Code, in your user directory:
 
 ```sh
-npx skills add <owner>/mcp-tool-definition-quality --skill mcp-tool-definition-quality -a claude-code -g
+npx skills add ariroffe72/mcp-tool-definition-quality --skill mcp-tool-definition-quality -a claude-code -g
 ```
 
 Requires Node.js 22.20 or later. You can also copy `skills/mcp-tool-definition-quality/` into your agent's skills folder by hand.
