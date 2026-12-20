@@ -1,5 +1,7 @@
 # mcp-tool-definition-quality
 
+[![skills.sh](https://skills.sh/b/ariroffe72/mcp-tool-definition-quality)](https://skills.sh/ariroffe72/mcp-tool-definition-quality)
+
 An [agent skill](https://agentskills.io) that helps coding agents write and review MCP tool definitions (names, descriptions, input and output schemas, annotations) so other agents can choose the right tool and call it correctly.
 
 It uses the **Tool Definition Quality Score (TDQS)**, an open specification by [Glama](https://glama.ai), as its rubric:
